@@ -24,6 +24,7 @@ LINE = (
 
 
 # Revision: landlord-plumber turn kept for grandma.
+# Second pass: one sentence, plain words, under the gate.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
